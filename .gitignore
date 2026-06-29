@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model artifacts (optional)
+# Uncomment if you DON'T want to store trained models in GitHub
+# models/*.pkl
+
+# Large datasets (optional)
+# Uncomment if you DON'T want to upload datasets
+# data/*.xlsx
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Logs
+*.log
